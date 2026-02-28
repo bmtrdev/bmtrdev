@@ -20,13 +20,4 @@ My hobby is exploring other people's open-source projects, integrating them into
 
 ---
 
-### GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bmtrdev&show_icons=true&theme=dracula&hide_border=true" alt="Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bmtrdev&layout=compact&theme=dracula&hide_border=true" alt="Top Languages" />
-</p>
-
----
-
 *Currently tinkering with Rust, Kubernetes and my personal Arch Linux setup.*
