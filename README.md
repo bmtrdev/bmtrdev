@@ -1,16 +1,32 @@
-## Hi there 👋
+# bmtrdev
 
-<!--
-**bmtrdev/bmtrdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Profile Views](https://komarev.com/ghpvc/?username=bmtrdev&label=Profile%20Views&color=181717&style=flat)
 
-Here are some ideas to get you started:
+### Hi, I'm bmtrdev
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Computer Science student & Arch Linux enthusiast.
+
+My hobby is exploring other people's open-source projects, integrating them into my system and customizing everything to fit my needs.
+
+---
+
+### Tech Stack
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=python,docker,git,kubernetes,rust,arch&perline=6" />
+  </a>
+</p>
+
+---
+
+### GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=bmtrdev&show_icons=true&theme=dracula&hide_border=true" alt="Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bmtrdev&layout=compact&theme=dracula&hide_border=true" alt="Top Languages" />
+</p>
+
+---
+
+*Currently tinkering with Rust, Kubernetes and my personal Arch Linux setup.*
